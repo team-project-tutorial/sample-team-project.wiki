@@ -8,7 +8,7 @@
 2. 여러 개발자들이 프로젝트에 참여하는 경우, Remote 저장소를 통해 다른 개발자들의 작업분을 다운받을 수 있고, 본인의 작업분을 업로드하여 분산된 환경에서 코드 관리와 협업이 용이
 
 ## Git WorkFlow
-![image](https://github.com/user-attachments/assets/c8fbd9b7-1ab9-486d-8d24-a5465372a741)!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9c2eb357-420f-47c4-8600-f2fba2a2ffd8/Git_Branch_Flow.png
+![image](https://github.com/user-attachments/assets/c8fbd9b7-1ab9-486d-8d24-a5465372a741)
 
 ## Git의 작업 공간
 1. Working Directory : project를 구성하는 파일들을 추가/수정/삭제하는 작업 공간
