@@ -12,3 +12,21 @@
 
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/b4c29b9c-d4fc-4010-a626-6d840cd5d38d" />
 
+---
+```yml
+services:
+  db:
+    image: postgres:16.2
+    container_name: postgres_local
+    environment:
+      POSTGRES_USER: your_username
+      POSTGRES_PASSWORD: your_password
+      POSTGRES_DB: your_database
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+volumes:
+  pg_data:
+```
