@@ -1,0 +1,5 @@
+- [[GitHub Organization 생성]]
+- [[Team Project Repository 생성]]
+- [[Intellij를 이용한 SpringBoot Project 생성]]
+- [[Initial Commit]]
+- [[intellij를 이용한 Java Code Style Convention 적용]]
