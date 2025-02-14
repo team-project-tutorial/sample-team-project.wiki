@@ -1,4 +1,4 @@
 - ## [[Commit Message Conventions]]
 - ## [[Package Structure]]
-- ## [[Java Code Style]]
+- ## [[Google Java Code Style]]
 - ## [[Git flow]]
