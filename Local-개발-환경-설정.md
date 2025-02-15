@@ -4,4 +4,3 @@
 - [[Intellij를 이용한 Java Code Style Convention 적용]]
 - [[Intellij를 이용한 Issue Tracking 연동(GitHub Project)]]
 - [[Docker-compose를 이용한 Local 개발 환경 구성]]
-- [[H2 In-memory DB를 이용한 Test 개발 환경 구성]]
