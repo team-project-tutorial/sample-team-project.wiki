@@ -1,4 +1,3 @@
 - [[GitHub Project 생성]]
 - [[Issue Template]]
 - [[Pull Request Template]]
-- [[Issue Tracking]]
