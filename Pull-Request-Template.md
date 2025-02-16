@@ -1,3 +1,4 @@
+# GitHub Pull Request Template
 ```markdown
 ## ✏️ 작업 내용 요약
 
@@ -37,3 +38,6 @@
 
 close #
 ```
+
+# Github PR Template 파일 경로
+> /.github/{PULL_REQUEST_TEMPLATE.md}
