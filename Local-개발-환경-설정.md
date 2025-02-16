@@ -1,6 +1,4 @@
 - [[GitHub Organization 생성]]
 - [[Team Project Repository 생성]]
 - [[Intellij를 이용한 SpringBoot Project 생성]]
-- [[Intellij를 이용한 Java Code Style Convention 적용]]
-- [[Intellij를 이용한 Issue Tracking 연동(GitHub Project)]]
 - [[Docker-compose를 이용한 Local 개발 환경 구성]]
