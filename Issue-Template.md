@@ -1,3 +1,5 @@
+# GitHub Issue Template
+
 ```markdown
 ---
 name: 기능 개발
@@ -18,3 +20,6 @@ assignees: ''
 - [ ] TODO
 - [ ] TODO
 ```
+
+# Github Issue Template 파일 경로
+> /.github/ISSUE_TEMPLATE/{ISSUE_TEMPLATE.md}
