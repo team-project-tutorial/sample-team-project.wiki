@@ -5,6 +5,7 @@
 - [[@SpringBootTest를 이용한 통합 테스트]]
 ---
 # 한걸음 더
+- [[Testcontainers 기반 테스트]]
 - [[MockitoExtensions을 이용한 서비스 계층(Service/Facade/UseCase) 테스트]]
 - [[@WebMvcTest를 이용한 Web 계층 테스트]]
 - [[wiremock을 이용한 외부 API 테스트]]
