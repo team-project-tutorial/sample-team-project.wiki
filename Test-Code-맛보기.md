@@ -2,7 +2,7 @@
 ---
 - [[H2 In-memory DB를 이용한 Test 개발 환경 구성]]
 - [[@DataJpaTest를 이용한 데이터 접근 계층(Repository) 테스트]]
-- [[@SpringBootTest를 이용한 통합 테스트]]
+- [[@SpringBootTest를 이용한 통합 환경 테스트]]
 ---
 # 한걸음 더
 - [[Testcontainers 기반 테스트]]
