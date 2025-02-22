@@ -19,8 +19,13 @@
 
 #### **1. 게시글 Service 설계 및 구현**
 - [ ] `BoardService` 구현
-  - [ ] 게시글 생성 메서드 : (`createBoard`) : 요청 객체를 Board Entity로 변환 후 `BoardRepository`를 이용한 저장
-  - [ ] 게시글 단건 조회 메서드 (`getBoardById`) : 요청 파라미터를 이용하여 `BoardRepository`를 통해 Board Entity를 조회하고 응답 객체로 변환 
+  - [ ] 게시글 생성 : (`createBoard`)
+    - [ ] 요청 객체 정의
+    - [ ] 응답 객체 정의
+    - [ ] 게시글 생성 로직 구현: 요청 객체를 Board Entity로 변환 후 `BoardRepository`를 이용한 저장
+    - [ ] 게시글 생성 후 Board Entity를 응답 객체로 변환
+  - [ ] 게시글 단건 조회 로직 (`getBoardById`)
+    - [ ] 요청 파라미터를 이용하여 `BoardRepository`를 통해 Board Entity를 조회하고 응답 객체로 변환 
   - [ ] 존재하지 않는 게시글 조회 시 예외 처리 (`BoardNotFoundException`) : 요청에 해당하는 게시글을 찾을 수 없습니다.
 
 #### **2. 게시글 Service 단위 테스트**
