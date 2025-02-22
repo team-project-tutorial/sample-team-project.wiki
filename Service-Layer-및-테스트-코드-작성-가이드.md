@@ -31,6 +31,7 @@
 #### **2. 게시글 Service 단위 테스트**
 - [ ] `@ExtendWith(MockitoExtension.class)`를 사용하여 Mockito 환경 설정
 - [ ] `@Mock`을 활용하여 `BoardRepository` Mocking
+- [ ] `@InjectMocks`을 활용하여 테스트 대상(sut)에 Mock 객체 주입
 - [ ] BDDMockito의 여러 메서드를 활용하여 Mock객체 (`BoardRepository`)의 행위 제어(Stubbing)
 - [ ] `BoardService`테스트 작성
   - [ ] 게시글 생성 테스트
