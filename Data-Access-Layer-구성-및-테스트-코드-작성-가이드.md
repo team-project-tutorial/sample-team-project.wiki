@@ -55,7 +55,7 @@ COMMENT ON COLUMN p_board.updated_at IS '게시글 마지막 수정 시간';
 
 ### 구현 시 참고 사항
 
-- `H2 In-memeory DB를 통해 Test하기 쉬운 환경을 구성`할 수 있습니다.
+- `H2 In-memeory DB`를 통해 `Test하기 쉬운 환경을 구성`할 수 있습니다.
 
 ```yml
 spring:
@@ -66,8 +66,8 @@ spring:
     password:
 ```
 
-- Test Profile 에서 `ddl-auto: create 설정을 통해 스키마를 편리하게 생성`할 수 있습니다.
-- Test Profile 에서 JPA의 `show-sql`, `format_sql`, `highlight_sql`설정을 통해 손쉽게 실행 쿼리를 확인할 수 있습니다.
+- Test Profile 에서 `ddl-auto: create 설정`을 통해 `스키마를 편리하게 생성`할 수 있습니다.
+- Test Profile 에서 JPA의 `show-sql`, `format_sql`, `highlight_sql`설정을 통해 손쉽게 `실행 쿼리를 확인`할 수 있습니다.
 
 ```yml
 spring:
@@ -101,8 +101,8 @@ spring:
         format_sql: true
         highlight_sql: true
 ```
-- `@ActiveProfiles`와 `@DataJpaTest`를 이용하여 test profile에서의 JPA Repository 테스트 환경을 손쉽게 구성할 수 있습니다.
-- `@Import`를 이용하여 테스트 실행에 필요한 Bean을 등록할 수 있습니다.
+- `@ActiveProfiles`와 `@DataJpaTest`를 이용하여 test profile에서의 `JPA Repository 테스트 환경`을 손쉽게 구성할 수 있습니다.
+- `@Import`를 이용하여 테스트 실행에 `필요한 Bean을 등록`할 수 있습니다.
 ```java
 @Import(JpaConfig.class)
 @DataJpaTest
