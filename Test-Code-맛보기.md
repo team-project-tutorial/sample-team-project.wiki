@@ -1,4 +1,4 @@
-[[Data 접근 계층 구성 및 Test 작성 Guide]]
+- [[Data 접근 계층 구성 및 Test 작성 Guide]]
 ---
 
 - [[실습 프로젝트 생성]]
