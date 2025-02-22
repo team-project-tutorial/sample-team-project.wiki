@@ -45,6 +45,19 @@
 - `@Service`를 활용하여 비지니스 로직을 수행하는 서비스 계층을 분리합니다.
 - `BoardNotFoundException`을 구성하여 예외를 처리합니다.
 - `@Transactional`을 비니지스 로직 성격에 알맞게 적용합니다.
+- `@Mock`과 `@InjectMocks`를 이용하여 Service Layer의 테스트 환경을 구성할 수 있습니다.
+```java
+@ExtendWith(MockitoExtension.class)
+class BoardServiceTest {
+
+	@Mock // mock 객체 선언
+	private BoardRepository boardRepository; //
+
+	@InjectMocks // mock 객체 주입
+	private BoardService boardService; // 테스트 대상(sut, System Under Test)
+...
+}
+```
 
 ---
 
