@@ -78,7 +78,7 @@ spring:
 
 - 위 설정을 적절히 활용하여 아래와 같이 Test profile을 구성할 수 있습니다.
 
-application-test.yml
+> application-test.yml
 
 ```yml
 spring:
@@ -96,8 +96,10 @@ spring:
         format_sql: true
         highlight_sql: true
 ```
-- @ActiveProfiles와 @DataJpaTest를 이용하여 test profile에서의 JPA Repository 테스트 환경을 손쉽게 구성할 수 있습니다.
+- `@ActiveProfiles`와 `@DataJpaTest`를 이용하여 test profile에서의 JPA Repository 테스트 환경을 손쉽게 구성할 수 있습니다.
+- `@Import`를 이용하여 테스트 실행에 필요한 Bean을 등록할 수 있습니다.
 ```java
+@Import(JpaConfig.class)
 @DataJpaTest
 @ActiveProfiles("test")
 class BoardRepositoryTest {
