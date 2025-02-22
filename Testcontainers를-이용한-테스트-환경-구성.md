@@ -28,8 +28,8 @@ public class PostgresTestContainersExtension implements BeforeAllCallback {
 	);
 
 	System.setProperty("spring.datasource.url", datasourceUrl);
-	System.setProperty("spring.datasource.username", "test");
-	System.setProperty("spring.datasource.password", "test");
+	System.setProperty("spring.datasource.username", "board");
+	System.setProperty("spring.datasource.password", "board");
     }
 }
 ```
