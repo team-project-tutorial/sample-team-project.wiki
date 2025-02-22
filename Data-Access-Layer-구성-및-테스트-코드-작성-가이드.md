@@ -2,14 +2,15 @@
 
 ### 목표
 
-> 게시판 Application을 구현하면서 JPA를 통해 Entity 모델을 구성하고, 객체와 테이블을 매핑하는 방법에 대해 학습합니다.
+- 게시판 Application을 구현하면서 JPA를 통해 Entity 모델을 구성해요 
+- 객체와 테이블을 매핑하는 방법에 대해 학습해요
 
 ---
 
 ### 요구 사항
 
-- 게시글 DDL을 통해 객체와 테이블의 관계를 Entity Class로 표현합니다.
-- @DataJpaTest를 이용하여 Test profile에서 기본적인 JpaRepository의 동작을 학습하는 테스트를 작성합니다.
+- 게시글 DDL을 통해 객체와 테이블의 관계를 Entity Class로 표현
+- @DataJpaTest를 이용하여 Test profile에서 기본적인 JpaRepository의 동작을 학습하는 테스트 작성
 
 ```sql
 create table p_board
@@ -55,7 +56,7 @@ COMMENT ON COLUMN p_board.updated_at IS '게시글 마지막 수정 시간';
 
 ### 구현 시 참고 사항
 
-- `H2 In-memeory DB`를 통해 `Test하기 쉬운 환경을 구성`할 수 있습니다.
+- `H2 In-memeory DB`를 통해 `Test하기 쉬운 환경을 구성`할 수 있어요
 
 ```yml
 spring:
@@ -66,8 +67,8 @@ spring:
     password:
 ```
 
-- Test Profile 에서 `ddl-auto: create 설정`을 통해 `스키마를 편리하게 생성`할 수 있습니다.
-- Test Profile 에서 JPA의 `show-sql`, `format_sql`, `highlight_sql`설정을 통해 손쉽게 `실행 쿼리를 확인`할 수 있습니다.
+- Test Profile 에서 `ddl-auto: create 설정`을 통해 `스키마를 편리하게 생성`할 수 있어요
+- Test Profile 에서 JPA의 `show-sql`, `format_sql`, `highlight_sql`설정을 통해 손쉽게 `실행 쿼리를 확인`할 수 있어요
 
 ```yml
 spring:
@@ -81,7 +82,7 @@ spring:
         highlight_sql: true
 ```
 
-- 위 설정을 적절히 활용하여 아래와 같이 Test profile을 구성할 수 있습니다.
+- 위 설정을 적절히 활용하여 아래와 같이 Test profile을 구성할 수 있어요
 
 > application-test.yml
 
@@ -101,8 +102,8 @@ spring:
         format_sql: true
         highlight_sql: true
 ```
-- `@ActiveProfiles`와 `@DataJpaTest`를 이용하여 test profile에서의 `JPA Repository 테스트 환경`을 손쉽게 구성할 수 있습니다.
-- `@Import`를 이용하여 테스트 실행에 `필요한 Bean을 등록`할 수 있습니다.
+- `@ActiveProfiles`와 `@DataJpaTest`를 이용하여 test profile에서의 `JPA Repository 테스트 환경`을 손쉽게 구성할 수 있어요
+- `@Import`를 이용하여 테스트 실행에 `필요한 Bean을 등록`할 수 있어요
 ```java
 @Import(JpaConfig.class)
 @DataJpaTest
@@ -116,7 +117,7 @@ class BoardRepositoryTest {
 
 ---
 ### 예제 코
-> 위 TODO를 모두 구현하셨다면, 아래 작성된 예제 코드와 비교해보세요.
+> 위 TODO를 모두 구현하셨다면, 아래 작성된 예제 코드와 비교해 보세요
 
 [Step1 예제 코드](https://github.com/team-project-tutorial/test-code-tutorial/tree/step/1-data-access-layer-test)
 - Branch : `step/1-data-access-layer-test`
