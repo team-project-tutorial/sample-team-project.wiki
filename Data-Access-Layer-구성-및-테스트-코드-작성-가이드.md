@@ -1,9 +1,10 @@
 ## Step1: Entity 설계 및 데이터 접근 계층 구현 및 테스트
----
 
 ### 목표
 
 > 게시판 Application을 구현하면서 JPA를 통해 Entity 모델을 구성하고, 객체와 테이블을 매핑하는 방법에 대해 학습합니다.
+
+---
 
 ### 요구 사항
 
@@ -28,6 +29,8 @@ COMMENT ON COLUMN p_board.created_at IS '게시글 생성 시간';
 COMMENT ON COLUMN p_board.updated_at IS '게시글 마지막 수정 시간';
 ```
 
+---
+
 ### TODO, 구현 기능 목록
 
 #### **1. 게시글 Entity 설계**
@@ -47,6 +50,8 @@ COMMENT ON COLUMN p_board.updated_at IS '게시글 마지막 수정 시간';
 - [ ] @DataJpaTest를 이용한 게시글 저장 TC 작성
 - [ ] @DataJpaTest를 이용한 특정 게시글 조회 TC 작성
 - [ ] 존재 하지 않는 게시글 조회 시 예외 발생 TC 작성
+
+---
 
 ### 구현 시 참고 사항
 
@@ -108,6 +113,8 @@ class BoardRepositoryTest {
 ...
 }
 ```
+
 ---
+
 [참조 코드](https://github.com/team-project-tutorial/test-code-tutorial/tree/step/1-data-access-layer-test)
 - Branch : `step/1-data-access-layer-test`
