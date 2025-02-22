@@ -22,7 +22,7 @@
 
 # 프로젝트 실행 방법
 
-- Local 환경에서 필요한 .env 양식 혹은 Docker Compose 등과 같이 실행에 필요한 요소를 포함
+- Local 환경에서 필요한 .env 양식 혹은 Docker Compose 등을 포함한 실행 방법을 포함
 
 # 설계 산출물
 
