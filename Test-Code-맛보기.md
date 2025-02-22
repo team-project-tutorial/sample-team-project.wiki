@@ -1,9 +1,8 @@
+# 테스트 코드 작성 가이드
 - Step1 : [[Data Access Layer 구성 및 테스트 코드 작성 가이드]]
 - Step2 : [[Service Layer 및 테스트 코드 작성 가이드]]
 - Step3 : [[Presentation Layer 및 테스트 코드 작성 가이드]]
 - Step4 : [[Spring Security 환경에서의 테스트 코드 작성 가이드]]
-
----
 
 ---
 # AS-IS
