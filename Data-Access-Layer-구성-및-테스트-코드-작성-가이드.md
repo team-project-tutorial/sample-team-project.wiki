@@ -115,6 +115,8 @@ class BoardRepositoryTest {
 ```
 
 ---
+### 작성 코드 확인
+> 위 TODO를 모두 구현하셨다면, 아래 작성된 코드와 비교해보세요.
 
 [참조 코드](https://github.com/team-project-tutorial/test-code-tutorial/tree/step/1-data-access-layer-test)
 - Branch : `step/1-data-access-layer-test`
