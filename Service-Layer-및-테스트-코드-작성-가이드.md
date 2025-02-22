@@ -60,53 +60,53 @@ class BoardServiceTest {
 ```
 - `BDDMockito`의 `BDDStubberImpl`에서 제공하는 여러 메서드를 활용하여 Mock객체의 행위를 제어할 수 있습니다.
 ```java
-    private static class BDDStubberImpl implements BDDStubber {
-        private final Stubber mockitoStubber;
+private static class BDDStubberImpl implements BDDStubber {
+	private final Stubber mockitoStubber;
 
-        public BDDStubberImpl(Stubber mockitoStubber) {
-            this.mockitoStubber = mockitoStubber;
-        }
+	public BDDStubberImpl(Stubber mockitoStubber) {
+		this.mockitoStubber = mockitoStubber;
+	}
 
-        public <T> T given(T mock) {
-            return (T)this.mockitoStubber.when(mock);
-        }
+	public <T> T given(T mock) {
+		return (T)this.mockitoStubber.when(mock);
+	}
 
-        public BDDStubber willAnswer(Answer<?> answer) {
-            return new BDDStubberImpl(this.mockitoStubber.doAnswer(answer));
-        }
+	public BDDStubber willAnswer(Answer<?> answer) {
+		return new BDDStubberImpl(this.mockitoStubber.doAnswer(answer));
+	}
 
-        public BDDStubber will(Answer<?> answer) {
-            return new BDDStubberImpl(this.mockitoStubber.doAnswer(answer));
-        }
+	public BDDStubber will(Answer<?> answer) {
+		return new BDDStubberImpl(this.mockitoStubber.doAnswer(answer));
+	}
 
-        public BDDStubber willDoNothing() {
-            return new BDDStubberImpl(this.mockitoStubber.doNothing());
-        }
+	public BDDStubber willDoNothing() {
+		return new BDDStubberImpl(this.mockitoStubber.doNothing());
+	}
 
-        public BDDStubber willReturn(Object toBeReturned) {
-            return new BDDStubberImpl(this.mockitoStubber.doReturn(toBeReturned));
-        }
+	public BDDStubber willReturn(Object toBeReturned) {
+		return new BDDStubberImpl(this.mockitoStubber.doReturn(toBeReturned));
+	}
 
-        public BDDStubber willReturn(Object toBeReturned, Object... nextToBeReturned) {
-            return new BDDStubberImpl(this.mockitoStubber.doReturn(toBeReturned).doReturn(nextToBeReturned));
-        }
+	public BDDStubber willReturn(Object toBeReturned, Object... nextToBeReturned) {
+		return new BDDStubberImpl(this.mockitoStubber.doReturn(toBeReturned).doReturn(nextToBeReturned));
+	}
 
-        public BDDStubber willThrow(Throwable... toBeThrown) {
-            return new BDDStubberImpl(this.mockitoStubber.doThrow(toBeThrown));
-        }
+	public BDDStubber willThrow(Throwable... toBeThrown) {
+		return new BDDStubberImpl(this.mockitoStubber.doThrow(toBeThrown));
+	}
 
-        public BDDStubber willThrow(Class<? extends Throwable> toBeThrown) {
-            return new BDDStubberImpl(this.mockitoStubber.doThrow(toBeThrown));
-        }
+	public BDDStubber willThrow(Class<? extends Throwable> toBeThrown) {
+		return new BDDStubberImpl(this.mockitoStubber.doThrow(toBeThrown));
+	}
 
-        public BDDStubber willThrow(Class<? extends Throwable> toBeThrown, Class<? extends Throwable>... nextToBeThrown) {
-            return new BDDStubberImpl(this.mockitoStubber.doThrow(toBeThrown, nextToBeThrown));
-        }
+	public BDDStubber willThrow(Class<? extends Throwable> toBeThrown, Class<? extends Throwable>... nextToBeThrown) {
+		return new BDDStubberImpl(this.mockitoStubber.doThrow(toBeThrown, nextToBeThrown));
+	}
 
-        public BDDStubber willCallRealMethod() {
-            return new BDDStubberImpl(this.mockitoStubber.doCallRealMethod());
-        }
-    }
+	public BDDStubber willCallRealMethod() {
+		return new BDDStubberImpl(this.mockitoStubber.doCallRealMethod());
+	}
+}
 ```
 ---
 
