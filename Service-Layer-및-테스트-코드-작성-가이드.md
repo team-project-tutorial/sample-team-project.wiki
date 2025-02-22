@@ -44,5 +44,5 @@
 
 ### 예제 코드 참고
 
-- [GitHub Repository](https://github.com/team-project-tutorial/tree/step/2-service-layer-test)
+- [참조 코드](https://github.com/team-project-tutorial/tree/step/2-service-layer-test)
 - Branch: `step/2-service-layer-test`
