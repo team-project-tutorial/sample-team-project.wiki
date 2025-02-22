@@ -51,7 +51,7 @@
 class BoardServiceTest {
 
 	@Mock // mock 객체 선언
-	private BoardRepository boardRepository; //
+	private BoardRepository boardRepository;
 
 	@InjectMocks // mock 객체 주입
 	private BoardService boardService; // 테스트 대상(sut, System Under Test)
