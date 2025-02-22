@@ -13,7 +13,7 @@
 - ~~MockitoExtensions을 이용한 서비스 계층(Service/Facade/UseCase) 테스트~~
 
 # TO-BE, 한걸음 더
-- [[Testcontainers 기반 테스트]]
+- [[Testcontainers를 이용한 테스트 환경 구성]]
 - [[wiremock을 이용한 외부 API 테스트]]
 - [[test-fixtures 맛보기]]
 - [[TC 기반 API Docs 생성 자동화 with Spring Rest Docs]]
