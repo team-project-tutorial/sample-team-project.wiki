@@ -40,7 +40,7 @@ public class TearDownExecutor implements InitializingBean {
 ```java
 @Import(TearDownExecutor.class)
 @SpringBootTest
-public abstract class IntegrationTestBase {
+public abstract class IntegrationTestBase extends BaseTest {
 
     @Autowired
     private TearDownExecutor tearDownExecutor;
