@@ -30,18 +30,18 @@ COMMENT ON COLUMN p_board.updated_at IS '게시글 마지막 수정 시간';
 
 ### TODO, 구현 기능 목록
 
-#### **1.게시글 Entity 설계**
+#### **1. 게시글 Entity 설계**
 - [ ] `p_board`의 컬럼을 기준으로 Board Entity 필드 설계
 - [ ] 게시글 Entity의 영속 처리를 위한 환경 설정
     - [ ] JpaConfig : JPA Auditing 사용을 위한 @EnableJpaAuditing 설정 적용
     - [ ] Auditing 적용을 위한 Annotation 추가 : @EntityListeners(AuditingEntityListener.class), @CreatedDate, @LastModifiedDate
 
-#### **2.Test 환경 구성**
+#### **2. Test 환경 구성**
 - [ ] test profile의 datasource, jpa 환경 설정 구성
     - [ ] h2 환경 설정 구성
     - [ ] jpa 환경 설정 구성
 
-#### **3.게시글 Repository 정의 및 TC 작성**
+#### **3. 게시글 Repository 정의 및 TC 작성**
 - [ ] 게시글 영속화를 위한 JpaRepository 정의
 - [ ] 게시글 Entity 생성을 위한 정적 팩터리 메서드 구현
 - [ ] @DataJpaTest를 이용한 게시글 저장 TC 작성
