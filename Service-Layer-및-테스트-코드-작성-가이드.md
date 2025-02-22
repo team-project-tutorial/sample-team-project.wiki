@@ -110,8 +110,8 @@ private static class BDDStubberImpl implements BDDStubber {
 ```
 ---
 
-### 예제 코드 참고
-> 위 TODO를 모두 구현하셨다면, 아래 작성된 코드와 비교해보세요.
+### 예제 코드
+> 위 TODO를 모두 구현하셨다면, 아래 작성된 예제 코드와 비교해보세요.
 
-- [참조 코드](https://github.com/team-project-tutorial/test-code-tutorial/tree/step/2-service-layer-test)
+- [예제 코드](https://github.com/team-project-tutorial/test-code-tutorial/tree/step/2-service-layer-test)
 - Branch: `step/2-service-layer-test`
