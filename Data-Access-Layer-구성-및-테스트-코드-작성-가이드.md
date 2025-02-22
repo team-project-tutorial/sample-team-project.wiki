@@ -96,6 +96,16 @@ spring:
         format_sql: true
         highlight_sql: true
 ```
+- @ActiveProfiles와 @DataJpaTest를 이용하여 test profile에서의 JPA Repository 테스트 환경을 손쉽게 구성할 수 있습니다.
+```java
+@DataJpaTest
+@ActiveProfiles("test")
+class BoardRepositoryTest {
+    @Autowired
+    private BoardRepository boardRepository;
+...
+}
+```
 ---
 [참조 코드](https://github.com/team-project-tutorial/test-code-tutorial/tree/step/1-data-access-layer-test)
 - Branch : `step/1-data-access-layer-test`
