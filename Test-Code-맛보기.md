@@ -6,9 +6,9 @@
 
 ---
 # AS-IS
-- [[H2 In-memory DB를 이용한 Test 개발 환경 구성]]
-- [[@DataJpaTest를 이용한 데이터 접근 계층(Repository) 테스트]]
-- [[@SpringBootTest를 이용한 통합 환경 테스트]]
+- ~~H2 In-memory DB를 이용한 Test 개발 환경 구성~~
+- ~~@DataJpaTest를 이용한 데이터 접근 계층(Repository) 테스트~~
+- ~~@SpringBootTest를 이용한 통합 환경 테스트~~
 # TO-BE, 한걸음 더
 - [[Testcontainers 기반 테스트]]
 - [[MockitoExtensions을 이용한 서비스 계층(Service/Facade/UseCase) 테스트]]
