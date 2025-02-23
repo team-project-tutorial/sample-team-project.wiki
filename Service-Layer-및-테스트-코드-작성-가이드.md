@@ -3,14 +3,16 @@ Step 2: Service Layer 구현 및 테스트
 
 ## 목표
 
-> 게시판 Application의 서비스 계층에서 비즈니스 로직을 구현하고, 테스트를 통해 검증하는 과정을 학습합니다.
+- 게시판 Application의 서비스 계층에서 비즈니스 로직을 구현해요
+- 테스트를 통해 검증하는 과정을 학습해요
 
 ---
 
 ## 요구 사항
 
-- 게시글 서비스 생성 및 조회 비즈니스 로직을 구현합니다.
-- @ExtendWith(MockitoExtension.class)를 이용하여 서비스 계층을 검증하기 위한 테스트를 작성합니다.
+- 게시글 서비스 생성 및 조회 비즈니스 로직을 구현해 보세요
+- 비지니스 로직 성격에 맞는 적절한 Transaction을 적용해 보세요
+- @ExtendWith(MockitoExtension.class)를 이용하여 서비스 계층을 검증하기 위한 테스트를 작성해 보세요
 
 ---
 
@@ -41,10 +43,9 @@ Step 2: Service Layer 구현 및 테스트
 
 ## 구현 시 참고 사항
 
-- `@Service`를 활용하여 비지니스 로직을 수행하는 서비스 계층을 분리합니다.
-- `BoardNotFoundException`을 구성하여 예외를 처리합니다.
-- `@Transactional`을 비니지스 로직 성격에 알맞게 적용합니다.
-- `@Mock`과 `@InjectMocks`를 이용하여 Service Layer의 테스트 환경을 구성할 수 있습니다.
+- `@Service`를 활용하여 비지니스 로직을 수행하는 서비스 계층을 분리하고 Bean으로 등록해요
+- `BoardNotFoundException`을 구성하여 예외를 처리해요
+- `@Mock`과 `@InjectMocks`를 이용하여 Service Layer의 테스트 환경을 구성할 수 있어요
 ```java
 @ExtendWith(MockitoExtension.class)
 class BoardServiceTest {
@@ -57,7 +58,7 @@ class BoardServiceTest {
 ...
 }
 ```
-- `BDDMockito`의 `BDDStubberImpl`에서 제공하는 여러 메서드를 활용하여 Mock객체의 행위를 제어할 수 있습니다.
+- `BDDMockito`의 `BDDStubberImpl`에서 제공하는 여러 메서드를 활용하여 Mock객체의 행위를 제어할 수 있어요
 ```java
 private static class BDDStubberImpl implements BDDStubber {
     private final Stubber mockitoStubber;
@@ -110,7 +111,7 @@ private static class BDDStubberImpl implements BDDStubber {
 ---
 
 ## 예제 코드
-> 위 TODO를 모두 구현하셨다면, 아래 작성된 예제 코드와 비교해보세요.
+> 위 TODO를 모두 구현하셨다면, 아래 작성된 예제 코드와 비교해 보세요
 
 - [Step2 예제 코드](https://github.com/team-project-tutorial/test-code-tutorial/tree/step/2-service-layer-test)
 - Branch: `step/2-service-layer-test`
