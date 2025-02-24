@@ -3,3 +3,4 @@
 - [[FetchType.LAZY vs FetchType.EAGER 동작 방식과 주의 사항]]
 - [[Entity 객체의 Equals and Hashcode 적용 시 주의 사항]]
 - [[1:N 연관관계의 fetch join을 이용한 pagination 시 주의 사항]]
+- [[1:1 연관관계의 주의 사항]]
