@@ -29,7 +29,7 @@ Step 2: Service Layer 구현 및 테스트
     - [ ] 요청 파라미터를 이용하여 `BoardRepository`를 통해 Board Entity를 조회하고 응답 객체로 변환 
   - [ ] 존재하지 않는 게시글 조회 시 예외 처리 (`BoardNotFoundException`) : 요청에 해당하는 게시글을 찾을 수 없습니다.
 
-### **2. 게시글 Service 단위 테스트**
+### **2. 게시글 Service 계층 테스트**
 - [ ] `@ExtendWith(MockitoExtension.class)`를 사용하여 Mockito 환경 설정
 - [ ] `@Mock`을 활용하여 `BoardRepository` Mocking
 - [ ] `@InjectMocks`을 활용하여 테스트 대상(sut)에 Mock 객체 주입
