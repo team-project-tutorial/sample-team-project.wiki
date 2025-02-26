@@ -19,7 +19,7 @@ wiremock을 이용한 외부 API 테스트
 ## 구현 시 참고 사항
 
 ```kotlin
-extra["springCloudVersion"] = "2023.0.3"
+extra["springCloudVersion"] = "2024.0.0"
 
 dependencyManagement {
     imports {
