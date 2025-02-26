@@ -6,10 +6,11 @@ wiremock을 이용한 외부 API 테스트
 ---
 
 ## TODO
-- [ ] 의존성 설정
+- [ ] Intellij http-client를 이용한 외부 API 호출 TC 작성
 - [ ] RestClient를 이용한 외부 API 호출 부 구현
+- [ ] @SpringBootTest 기반 API 호출 TC 작성
+- [ ] wiremock 사용을 위한 의존성 추가
 - [ ] wiremock 기반 외부 API 호출 TC 작성
-- [ ] intellij http-client를 이용한 외부 API 호출 TC 작성
 - [ ] wiremock vs Intelij http-clinet 장/단 비교
 - [ ] wiremock 기반 TC의 보호 아래 외부 API 호출 부 구현체 변경 (RestClient -> FeignClient)
 - [ ] 다양한 응답 상태 제어를 통한 시스템 반응 검증 TC 구현(200, 400, 500, read/connection timeout)
