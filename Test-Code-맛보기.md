@@ -18,6 +18,7 @@
 - [[test-fixtures 맛보기]]
 - [[RDB TearDown]]
 - [[flyway]]
+- [[일급 컬렉션]]
 - [[TC 기반 API Docs 생성 자동화 with Spring Rest Docs]]
 - [[Test Coverage 측정 with Jacoco]]
 - [[Internal Application Event Test]]
