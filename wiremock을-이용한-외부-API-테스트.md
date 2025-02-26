@@ -12,7 +12,7 @@ wiremock을 이용한 외부 API 테스트
 - [ ] intellij http-client를 이용한 외부 API 호출 TC 작성
 - [ ] wiremock vs Intelij http-clinet 장/단 비교
 - [ ] wiremock 기반 TC의 보호 아래 외부 API 호출 부 구현체 변경 (RestClient -> FeignClient)
-- [ ] 다양한 응답 상태 제어를 통한 시스템 반응 TC 구현(200, 400, 500, read/connection timeout)
+- [ ] 다양한 응답 상태 제어를 통한 시스템 반응 검증 TC 구현(200, 400, 500, read/connection timeout)
 - [ ] FeignClient ErrorDecoder 구현
 
 ---
