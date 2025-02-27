@@ -5,6 +5,10 @@ wiremock을 이용한 외부 API 테스트
 
 ---
 
+## 요구사항
+
+---
+
 ## TODO
 - [ ] Intellij http-client를 이용한 외부 API 호출 TC 작성
 - [ ] RestClient를 이용한 외부 API 호출 부 구현
