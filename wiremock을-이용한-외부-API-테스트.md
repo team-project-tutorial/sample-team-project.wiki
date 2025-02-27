@@ -39,6 +39,19 @@ dependencies {
 }
 ```
 
+- test profile에서 wiremock과 통신하기 위한 환경을 구성하기 위해 아래와 같이 구성해 볼 수 있어요
+```yml
+typicode-api:
+  baseurl: https://jsonplaceholder.typicode.com
+  todo-path: /todos/{id}
+---
+
+spring.config.activate.on-profile: test
+typicode-api:
+  baseurl: http://localhost:${wiremock.server.port}
+
+```
+
 - wiremock 기반 TC 동작 환경 구성을 위해 아래와 같은 설정을 구성해 볼 수 있어요
 ```java
 @AutoConfigureWireMock(port = 0)
