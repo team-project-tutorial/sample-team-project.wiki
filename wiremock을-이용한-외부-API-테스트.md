@@ -47,6 +47,29 @@ public abstract class WiremockTestBase {
 }
 ```
 
+- wiremock을 활용한 TC에서 아래와 같은 json 파일을 구성하여 응답을 stubbing 해 볼 수 있어요
+```json
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/todos/1"
+  },
+  "response": {
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "status": 200,
+    "jsonBody": {
+      "userId": 1,
+      "id": 1,
+      "title": "delectus aut autem",
+      "completed": false
+    }
+  }
+}
+
+```
+
 ---
 
 ## 예제 코드
