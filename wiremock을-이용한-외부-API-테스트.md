@@ -37,3 +37,23 @@ dependencies {
     testImplementation("org.springframework.cloud:spring-cloud-contract-wiremock")
 }
 ```
+
+---
+
+## 예제 코드
+> 위 TODO를 모두 구현하셨다면, 아래 작성된 예제 코드와 비교해 보세요
+
+[Step1 RestClient를 이용한 외부 API 호출](https://github.com/team-project-tutorial/wiremock-tutorial)
+- Branch : `step/1-call-external-api-with-restclient`
+
+[Step2 wiremock 적용](https://github.com/team-project-tutorial/wiremock-tutorial)
+- Branch : `step/2-apply-wiremock`
+
+[Step3 wiremock을 활용한 다양한 TC 작성](https://github.com/team-project-tutorial/wiremock-tutorial)
+- Branch : `step/3-wiremock-test`
+
+[Step4 wiremock 기반 테스트 코드 보호 아래 FeignClient로 리팩토링](https://github.com/team-project-tutorial/wiremock-tutorial)
+- Branch : `step/4-change-restclient-to-feignclient-test`
+
+[Step5 FeignClient예외 처리를 위한 ErrorDecoder](https://github.com/team-project-tutorial/wiremock-tutorial)
+- Branch : `step/5-feignclient-errordecoder-test`
