@@ -24,6 +24,7 @@ wiremock을 이용한 외부 API 테스트
 ---
 ## 구현 시 참고 사항
 
+- wiremock 사용을 위해 아래와 같은 의존성을 추가해 볼 수 있어요
 ```kotlin
 extra["springCloudVersion"] = "2024.0.0"
 
@@ -35,6 +36,14 @@ dependencyManagement {
 
 dependencies {
     testImplementation("org.springframework.cloud:spring-cloud-contract-wiremock")
+}
+```
+
+- wiremock 기반 TC 동작 환경 구성을 위해 아래와 같은 설정을 구성해 볼 수 있어요
+```java
+@AutoConfigureWireMock(port = 0)
+public abstract class WiremockTestBase {
+
 }
 ```
 
