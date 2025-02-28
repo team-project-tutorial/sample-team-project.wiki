@@ -20,4 +20,4 @@
 - [[flyway]]
 - [[TC 기반 API Docs 생성 자동화 with Spring Rest Docs]]
 - [[Test Coverage 측정 with Jacoco]]
-- [[Internal Application Event Test]]
+- [[Application Internal Event Test]]
