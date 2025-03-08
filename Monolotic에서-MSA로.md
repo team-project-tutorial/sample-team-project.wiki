@@ -4,3 +4,4 @@
 - [[multi-module 구조 맛보기]]
 - [[공통 관심 사항 추출]]
 - [[containerize]]
+- [[MSA 실습]]
