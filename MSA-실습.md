@@ -1,4 +1,5 @@
 - [[Step1. 프로젝트 구성]]
 - [[Step2. 상품 서비스 구현]]
 - [[Step3. 주문 서비스 구현]]
-- [[Step4. 통신 구조 리팩토링 : FeignClient -> Kafka]]
+- [[Step4. 통신 구조 리팩토링: FeignClient -> Kafka]]
+- [[Step5. 응답 속도 개선: 캐싱 적용]]
