@@ -18,10 +18,16 @@ Step1. MSA 실습 프로젝트 구성
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/6b284b12-8c97-43d8-851b-54b4d583bda8" />
 
 - [ ] 생성된 프로젝트 git push
+<img width="1570" alt="image" src="https://github.com/user-attachments/assets/451e0590-7529-442e-81ef-6f64070db2e9" />
+
 ```shell
 git init
-git remote add origin -add {your github repository url}
+git remote add origin -add { your github repository url }
+git remote -v
 ```
+
+<img width="485" alt="image" src="https://github.com/user-attachments/assets/a799e865-298c-4002-a27a-e53e381a888c" />
+
 
 - [ ] root project build.gradle.kts 수정
 ```kotlin
