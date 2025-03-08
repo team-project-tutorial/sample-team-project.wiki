@@ -8,23 +8,20 @@ Step1. MSA 실습 프로젝트 구성
 ---
 ## TODO
 ### 1. Project 생성
-
-<details>
-<summary>Intellij를 이용한 Spring Boot Project 생성</summary>
-<div>
-
+- [ ] 초기 프로젝트 생성
+#### 의존성 없는 Empty Spring Boot Project 생성
 <img width="868" alt="image" src="https://github.com/user-attachments/assets/caccf2b6-f191-4cc7-badc-5795e5107cba" />
 
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/b87f46b5-7397-4115-a9c1-343796afa5fb" />
-> 의존성 선택 없이 Empty Spring Boot Project 생성
 
+#### root project의 src 경로 삭제
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/6b284b12-8c97-43d8-851b-54b4d583bda8" />
 
-<img width="2032" alt="image" src="https://github.com/user-attachments/assets/8b8709e1-9323-4602-be79-753316e49f71" />
-
-
-</div>
-</details>
+- [ ] 생성된 프로젝트 git push
+```shell
+git init
+git remote add origin -add {your github repository url}
+```
 
 - [ ] root project build.gradle.kts 수정
 ```kotlin
@@ -68,11 +65,9 @@ subprojects {
         testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     }
 }
-
 ```
 
 - [ ] [.gitignore 설정](https://www.toptal.com/developers/gitignore/api/java,kotlin,groovy,maven,gradle,intellij+all,visualstudiocode,macos,windows,redis)
-
 
 ### 2. Root Module 설정
 - [ ] 공통 의존성 설정
