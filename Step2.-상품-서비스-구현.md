@@ -32,18 +32,20 @@ CREATE TABLE p_products (
   - [ ] 상품 Repository 정의
   - [ ] 상품 생성 Service 구현
     - [ ] 상품 생성 요청 정의
-예를 들면,
+
 |필드|타입|설명|
 |------|---|---|
 |name|String|상품명|
 |price|BigDecimal|상품 가격|
 |stock|int|상품 재고|
+
   - [ ] 상품 Controller 구현
     - API : POST /api/products
     - Response Http Status : 201 CREATED
 - [ ] 상품 단건 조회 API 개발
   - [ ] 상품 조회 Service 구현
     - [ ] 상품 조희 응답 정의
+
 |필드|타입|설명|
 |------|---|---|
 |id|UUID|상품 식별자|
