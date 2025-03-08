@@ -1,6 +1,10 @@
 상품 서비스 개발
 ===
 ## 요구 사항
+- 아래 상품 DDL을 통해 객체와 테이블의 관계를 JPA Entity Class로 표현하세요
+- 각 컬럼의 특성에 따른 제약 사항 및 도메인 로직을 구성하세요
+- 상품 생성 및 상품 단건 조회를 제공하는 micro-service를 설계하고 구현하세요
+
 ```sql
 CREATE TABLE p_products (
     id UUID PRIMARY KEY,
@@ -21,6 +25,7 @@ CREATE TABLE p_products (
 |updated_at|LocalDateTime|수정일시|
 
 ===
+---
 ## TODO
 - [ ] 상품 등록 API 개발
   - [ ] 상품 테이블 설계
