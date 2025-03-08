@@ -15,6 +15,8 @@ CREATE TABLE p_products (
     updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 ```
+
+예를 들면,
 |필드|타입|설명|
 |------|---|---|
 |id|UUID|상품 식별자|
@@ -35,7 +37,7 @@ CREATE TABLE p_products (
 - [ ] 상품 Repository 정의
 
 #### 2. 상품 생성 Service 구현
-- [ ] 상품 생성 요청 정의
+- [ ] 상품 생성 요청 객체 정의
 - [ ] 상품 생성 로직 구현
 
 |필드|타입|설명|
