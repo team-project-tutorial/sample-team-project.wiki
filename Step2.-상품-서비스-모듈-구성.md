@@ -30,3 +30,5 @@ include("product")
 ---
 ### 3. product module 등록 확인
 <img width="269" alt="image" src="https://github.com/user-attachments/assets/9d01b785-891f-475e-a0cd-88ccaa297675" />
+
+<img width="1281" alt="image" src="https://github.com/user-attachments/assets/ffa11356-9e75-4acc-8960-132ac7739980" />
