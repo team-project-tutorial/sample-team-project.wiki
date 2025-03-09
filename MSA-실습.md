@@ -3,3 +3,5 @@
 - [[Step3. 주문 서비스 구현]]
 - [[Step4. 통신 구조 리팩토링: FeignClient -> Kafka]]
 - [[Step5. 응답 속도 개선: 캐싱 적용]]
+- [[Step6. 공통 모듈 구성]]
+- [[Step7. ErrorDecoder]]
