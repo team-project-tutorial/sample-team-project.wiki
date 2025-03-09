@@ -1,3 +1,7 @@
+
+![통신구조변경](https://github.com/user-attachments/assets/64533a12-fa0a-401c-9917-25d6dd0b4c6c)
+
+
 ```yml
 services:
   zookeeper:
