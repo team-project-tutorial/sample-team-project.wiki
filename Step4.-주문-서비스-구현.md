@@ -17,7 +17,6 @@ CREATE TABLE p_orders (
     updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
-```sql
 CREATE TABLE order_items (
     id UUID PRIMARY KEY,
     order_id UUID NOT NULL, // 주문 번호
@@ -27,6 +26,7 @@ CREATE TABLE order_items (
     created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
+
 ```
 
 ---
