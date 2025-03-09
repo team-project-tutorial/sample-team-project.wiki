@@ -79,17 +79,6 @@ subprojects {
 - [ ] 공통 의존성 설정
 - [ ] 빌드 옵션 설정
 
-### 3. Sub Module 생성 및 설정
-- [ ] Product Module 생성
-<img width="1091" alt="image" src="https://github.com/user-attachments/assets/9356848b-4621-4aae-851e-f2640bbb8636" />
-
-<img width="912" alt="image" src="https://github.com/user-attachments/assets/2bdf6053-4aa4-4659-8c4d-b8e0c8b02713" />
-
-<img width="912" alt="image" src="https://github.com/user-attachments/assets/5eadfd58-cd80-40d2-ba9b-801ba2bae566" />
-- 필요 의존성 설정
-
-- [ ] Product Module 등록
-
 ---
 ## 참조 URL
 - [[multi-module 구조 맛보기]]
