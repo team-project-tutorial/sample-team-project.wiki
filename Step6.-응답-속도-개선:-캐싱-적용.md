@@ -1,4 +1,5 @@
 ```yml
+services:
   msa-practice-redis:
     image: redis:7.2.7
     container_name: msa-practice-redis
