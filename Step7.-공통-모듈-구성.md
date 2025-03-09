@@ -1,3 +1,4 @@
+### 공통 모듈 빌드 설정
 ```kotlin
 dependencies {
     api("org.springframework.boot:spring-boot-starter-web")
@@ -16,7 +17,7 @@ tasks.withType<BootJar>().configureEach {
   - Task BootJar: Enabled=false 설정
 
 ---
-
+### 공통 모듈 사용을 위한 의존성 추가 설정
 ```kotlin
 dependencies {
     implementation(project(":common"))
