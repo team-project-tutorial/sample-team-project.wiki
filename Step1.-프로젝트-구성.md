@@ -77,7 +77,41 @@ subprojects {
 
 ### 2. Root Module 설정
 - [ ] 공통 의존성 설정
+
+```kotlin
+subprojects {
+    apply(plugin = "java-library")
+    apply(plugin = "org.springframework.boot")
+    apply(plugin = "io.spring.dependency-management")
+
+    dependencies {
+        compileOnly("org.projectlombok:lombok")
+        annotationProcessor("org.projectlombok:lombok")
+
+        testImplementation("org.springframework.boot:spring-boot-starter-test")
+        testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    }
+}
+```
+> build.gradle.kts
+
 - [ ] 빌드 옵션 설정
+
+```kotlin
+allprojects {
+    group = "io.sparta"
+
+    repositories {
+        mavenCentral()
+    }
+
+    tasks.withType<Test> { useJUnitPlatform() }
+    tasks.matching { it is Jar || it is BootJar }.configureEach {
+        enabled = false
+    }
+}
+```
+> build.gradle.kts
 
 ---
 ## 참조 URL
