@@ -30,6 +30,7 @@ git remote -v
 
 - [ ] [.gitignore 설정](https://www.toptal.com/developers/gitignore/api/java,kotlin,groovy,maven,gradle,intellij+all,visualstudiocode,macos,windows,redis)
 
+---
 ### 2. Root Module build.gradle.kts 설정
 - [ ] 공통 의존성 설정
 
