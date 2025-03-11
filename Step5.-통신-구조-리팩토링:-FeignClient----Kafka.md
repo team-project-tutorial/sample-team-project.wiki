@@ -48,5 +48,17 @@ services:
       - zookeeper
       - broker-1
 ```
+![kafka_1](https://github.com/user-attachments/assets/01103549-9fd4-48e0-9c47-9e7c694afc14)
+![kafka2](https://github.com/user-attachments/assets/abaa953b-5a9b-4738-b94a-5d0c98a7b5bc)
+![kafka3](https://github.com/user-attachments/assets/d0c738e5-84d3-49e0-bfc4-a93b9edb75f2)
+![kafka4](https://github.com/user-attachments/assets/14a9b47e-abd4-4300-b02b-d7ac4beb102c)
+![kafka5](https://github.com/user-attachments/assets/899a607e-4680-407d-8dde-fa1f96954d5a)
+![kafka6](https://github.com/user-attachments/assets/7301d41b-5ba1-4d11-b830-0d316336dc14)
 
+
+
+
+---
+TOBE
 // Transactional OutBox
+
