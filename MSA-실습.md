@@ -14,3 +14,7 @@
 - [[Step1. ErrorDecoder]]
 - [[Step2. 응답 속도 개선: 캐싱 적용]]
 - [[Step3. 통신 구조 리팩토링: FeignClient -> Kafka]]
+
+---
+### Temp
+[[temp]]
