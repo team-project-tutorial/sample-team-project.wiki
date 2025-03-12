@@ -11,6 +11,6 @@
 
 ---
 ### Part 2
-- [[Step1. 통신 구조 리팩토링: FeignClient -> Kafka]]
+- [[Step1. ErrorDecoder]]
 - [[Step2. 응답 속도 개선: 캐싱 적용]]
-- [[Step3. ErrorDecoder]]
+- [[Step3. 통신 구조 리팩토링: FeignClient -> Kafka]]
