@@ -1,6 +1,9 @@
+# 프로젝트 생성
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/a1c5c5f4-6075-4013-9853-2b2879e98674" />
+
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/d6c50965-b201-40ba-b70b-5d831f8dc5dd" />
 
+## gitignore
 ```
 # Created by https://www.toptal.com/developers/gitignore/api/java,groovy,kotlin,gradle,maven,macos,windows,intellij+all
 # Edit at https://www.toptal.com/developers/gitignore?templates=java,groovy,kotlin,gradle,maven,macos,windows,intellij+all
@@ -256,4 +259,64 @@ gradle-app.setting
 *.hprof
 
 # End of https://www.toptal.com/developers/gitignore/api/java,groovy,kotlin,gradle,maven,macos,windows,intellij+all
+```
+
+---
+```groovy
+plugins {
+    id 'java-library'
+    id 'org.springframework.boot' version '3.4.3'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+import org.springframework.boot.gradle.tasks.bundling.BootJar
+
+apply plugin: 'java-library'
+apply plugin: 'org.springframework.boot'
+apply plugin: 'io.spring.dependency-management'
+
+java {
+    toolchain.languageVersion.set(JavaLanguageVersion.of(17))
+}
+
+allprojects {
+    group = 'io.sparta'
+
+    repositories {
+        mavenCentral()
+    }
+    
+    tasks.withType(Test).configureEach {
+        useJUnitPlatform()
+    }
+
+    tasks.withType(Jar).configureEach {
+        enabled = false
+    }
+
+    tasks.withType(BootJar).configureEach {
+        enabled = false
+    }
+}
+
+subprojects {
+    apply plugin: 'java-library'
+    apply plugin: 'org.springframework.boot'
+    apply plugin: 'io.spring.dependency-management'
+
+    dependencies {
+        compileOnly 'org.projectlombok:lombok'
+        annotationProcessor 'org.projectlombok:lombok'
+
+        testImplementation 'org.springframework.boot:spring-boot-starter-test'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    }
+}
+
 ```
