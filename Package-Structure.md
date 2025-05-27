@@ -24,7 +24,7 @@ com.example.project
   - [model/dto] : 요청/응답 객체
 - [service/application]: 비지니스 로직 처리 부(facade, use-case, service)
 - domain
-  - entity: 데이터 포장 객체 (JPA Entity)
+  - model: 데이터 포장 객체 (JPA Entity)
   - repository: 데이터 접근 계층(JPA Repository)
 - excption : 도메인이 발생시키는 예외 처리를 위한 비지니즈 Exception 클래스
 
@@ -36,7 +36,7 @@ domain
  │   ├── usecase
  │   ├── facade
  ├── domain
- │   ├── entity     
+ │   ├── model     
  │   ├── repository
  ├── excption
 ...
